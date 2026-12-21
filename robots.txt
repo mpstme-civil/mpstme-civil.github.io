@@ -1,0 +1,5 @@
+# The page itself stays crawlable so search engines can read its noindex tag.
+# The files below cannot carry that tag, so crawlers are kept out of them instead.
+User-agent: *
+Disallow: /video/
+Disallow: /img/
